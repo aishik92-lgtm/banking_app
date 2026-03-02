@@ -1,2 +1,4 @@
 # banking_app
-Banking application project
+Banking application project - Aishik Sengupta
+
+
